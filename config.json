@@ -1,0 +1,20 @@
+{
+  "selected_model": "Model C",
+  "loss": "Huber",
+  "threshold": 0.0278323907405138,
+  "threshold_percentile": 95,
+  "error_metric": "ölçekli özelliklerde kayıt başına MSE",
+  "features": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "huber_delta": 1.0,
+  "epochs": 20,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "seed": 42
+}
