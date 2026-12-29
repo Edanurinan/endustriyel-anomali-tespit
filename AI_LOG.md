@@ -26,3 +26,7 @@ Claude (Anthropic) kullanıldı. Veri üretimi, eğitim, tahmin ve test kodları
 - Repodaki kodlar yapay zekâ aracı tarafından ayrı bir ortamda baştan çalıştırıldı; eğitim süreleri dışında `results.csv` ile aynı sonuçlar elde edildi.
 - `sistem_testleri.py` içindeki bütün testler geçti.
 - `predict.py --dogrula` ile 450 test kaydında kaydetme öncesi ve sonrası etiketlerin aynı olduğu görüldü; en büyük hata farkı 10⁻⁶'nın altında.
+
+## Yaptığım düzenlemeler
+
+Yapay zekânın ürettiği kodda elle bir değişiklik yapmadım. Kodlar repoda üretildiği haliyle duruyor.
