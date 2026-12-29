@@ -1,0 +1,10 @@
+﻿Test,Beklenen,Sonuc,Hata,Mesaj,Gecti
+Normal çalışma değerleri,NORMAL,NORMAL,0.000384,,True
+Aşırı sıcaklık,ANOMALİ,ANOMALİ,8.056317,,True
+Yüksek titreşim,ANOMALİ,ANOMALİ,15.985642,,True
+Negatif motor devri,GEÇERSİZ,GEÇERSİZ,,"Motor_RPM negatif olamaz, gelen değer: -500",True
+Eksik sensör bilgisi,GEÇERSİZ,GEÇERSİZ,,Eksik sensör bilgisi: Pressure,True
+Sayısal alana metin,GEÇERSİZ,GEÇERSİZ,,"Temperature sayısal olmalı, gelen değer: 'çok sıcak'",True
+Tüm sensörler sıfır,ANOMALİ,ANOMALİ,4.347067,Bütün sensörler sıfır: sensör bağlantısını kontrol edin.,True
+"Aynı sensör, not A-103",NORMAL,NORMAL,0.000384,,True
+"Aynı sensör, not A-107",NORMAL,NORMAL,0.000384,,True
